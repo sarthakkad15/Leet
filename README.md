@@ -208,6 +208,7 @@ This repository contains my solutions to LeetCode problems in C++. Solutions are
 | [0231-power-of-two](https://github.com/sarthakkad15/Leet/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sarthakkad15/Leet/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/sarthakkad15/Leet/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/sarthakkad15/Leet/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sarthakkad15/Leet/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sarthakkad15/Leet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/sarthakkad15/Leet/tree/master/0507-perfect-number) |
@@ -744,4 +745,8 @@ This repository contains my solutions to LeetCode problems in C++. Solutions are
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sarthakkad15/Leet/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sarthakkad15/Leet/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
