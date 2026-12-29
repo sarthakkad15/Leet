@@ -237,6 +237,7 @@ This repository contains my solutions to LeetCode problems in C++. Solutions are
 | [3875-construct-uniform-parity-array-i](https://github.com/sarthakkad15/Leet/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sarthakkad15/Leet/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/sarthakkad15/Leet/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/sarthakkad15/Leet/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -328,6 +329,7 @@ This repository contains my solutions to LeetCode problems in C++. Solutions are
 | [3612-process-string-with-special-operations-i](https://github.com/sarthakkad15/Leet/tree/master/3612-process-string-with-special-operations-i) |
 | [3838-weighted-word-mapping](https://github.com/sarthakkad15/Leet/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sarthakkad15/Leet/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/sarthakkad15/Leet/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/sarthakkad15/Leet/tree/master/3931-check-adjacent-digit-differences) |
 ## Greedy
 |  |
@@ -501,6 +503,7 @@ This repository contains my solutions to LeetCode problems in C++. Solutions are
 | [3726-remove-zeros-in-decimal-representation](https://github.com/sarthakkad15/Leet/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3838-weighted-word-mapping](https://github.com/sarthakkad15/Leet/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/sarthakkad15/Leet/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sarthakkad15/Leet/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
