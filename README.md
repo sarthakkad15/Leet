@@ -667,6 +667,7 @@ This repository contains my solutions to LeetCode problems in C++. Solutions are
 | ------- |
 | [0207-course-schedule](https://github.com/sarthakkad15/Leet/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/sarthakkad15/Leet/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/sarthakkad15/Leet/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/sarthakkad15/Leet/tree/master/3310-remove-methods-from-project) |
 ## Backtracking
 |  |
